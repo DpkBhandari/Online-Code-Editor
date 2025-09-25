@@ -33,7 +33,7 @@ An **Online Code Editor** platform with **user authentication, email verificatio
 ## Tech Stack
 
 | Layer          | Technology                         |
-|----------------|----------------------------------=-|
+|----------------|------------------------------------|
 | Frontend       | React, React Router, Tailwind CSS  |
 | Backend        | Node.js, Express.js                |
 | Database       | MongoDB Atlas                      |
@@ -162,7 +162,7 @@ You can freely use, modify, and distribute this code for personal and commercial
 
 ```vbnet 
 
-I can also make a more visually appealing version with **screenshots, badges, and API examples if you want, so it looks like a professional GitHub project page. 
+I can also make a more visually appealing version with screenshots, badges, and API examples if you want, so it looks like a professional GitHub project page. 
 
 ```
 
