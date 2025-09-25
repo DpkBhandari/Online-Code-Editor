@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Logo from "../assets/react.svg";
+import Logo from "../assets/remote.png";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
 

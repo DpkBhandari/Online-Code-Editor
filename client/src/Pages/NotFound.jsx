@@ -2,6 +2,7 @@ import { CiHome } from "react-icons/ci";
 import { useNavigate } from "react-router-dom";
 
 export default function NotFound() {
+  document.title = "page not found | online code editor ";
   const navigate = useNavigate();
 
   return (

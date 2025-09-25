@@ -1,7 +1,8 @@
-import logo from "../assets/react.svg";
+import logo from "../assets/remote.png";
 import { useState } from "react";
 
 export default function HomePage() {
+  document.title = "Home page | online code editor";
   const [roomId, setRoomId] = useState("");
   const [username, setUsername] = useState("");
 
@@ -41,7 +42,7 @@ export default function HomePage() {
       <div className="flex flex-col gap-4 items-center justify-center w-full">
         <button
           onClick={handleJoin}
-          className="h-12 px-6 bg-blue-500 text-white hover:shadow-2xl hover:shadow-amber-900 flex items-center text-xl rounded-md hover:bg-blue-400"
+          className="h-12 w-full  px-6 bg-blue-500 text-white hover:shadow-2xl hover:shadow-amber-900 text-xl rounded-md hover:bg-blue-400"
         >
           Join
         </button>
